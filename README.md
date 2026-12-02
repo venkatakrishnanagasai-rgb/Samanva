@@ -1,5 +1,7 @@
 Samanva AI Task Assistant - User Documentation
 
+Samanva AI Task Assistant - User Documentation
+
 # Samanva AI Task Assistant - User Documentation
 
 ## Introduction
@@ -81,6 +83,8 @@ Samanva authenticates exclusively via **Atlassian OAuth 2.0 (3LO)**. **Atlassian
 - **Sample Excel Workbook:** [samanva_test_team_dimonds.xlsx](https://github.com/venkatakrishnanagasai-rgb/Samanva/releases/download/v1.1.0/samanva_test_team_dimonds.xlsx)
 - **CSV Template:** [task_import_template.csv](https://github.com/venkatakrishnanagasai-rgb/Samanva/releases/download/v1.1.0/task_import_template.csv)
 - *(Both files are also bundled inside the `examples/` folder of the release archive.)*
+
+> **Important Note on Excel Templates & Team Member Names:** Please use the Excel/CSV template format from the `examples/` folder (`samanva_test_team_dimonds.xlsx` or `task_import_template.csv`), and make sure the team member names in your sheet (`assignee`, `assigned_by`, `requirement_given_by`, `contributors`) match the actual user names in your connected Jira Cloud project so there are no issues while running Jira sync (owner assignment, collaborator subtasks, watchers, and `@mention` pills).
 
 ### Step-by-Step Test Walkthrough
 1. **Import Tasks:**
