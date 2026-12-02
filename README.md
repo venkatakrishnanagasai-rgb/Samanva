@@ -45,9 +45,13 @@ Samanva authenticates exclusively via **Atlassian OAuth 2.0 (3LO)**. **Atlassian
 
 | Scope / Permission | Purpose |
 |---|---|
-| `read:jira-work` | Read accessible Jira projects, issue types, and verify existing Jira issue keys before syncing. |
+| `read:jira-work` | Read Jira issues, issue types, and verify existing Jira issue keys before syncing. |
 | `write:jira-work` | Create approved Jira issues and collaborator subtasks, post review comments, link duplicate/related issues, and update approved fields. |
 | `read:jira-user` | Look up assignable Jira users in the target project for accountable owner, collaborator, watcher selection, and `@mention` pills. |
+| `read:project:jira` | List accessible Jira Cloud projects in the project selector. |
+| `read:board-scope:jira-software` | Read Agile boards and backlog configuration for the selected Jira project. |
+| `read:sprint:jira-software` | Read active and future Agile sprints for sprint planning. |
+| `write:sprint:jira-software` | Assign approved Jira issues to the selected Agile sprint. |
 | `offline_access` | Maintain OAuth session continuity without repeated re-authorization. |
 | **Forge App Scopes** | `storage:app`, `manage:jira-configuration`, `read:jira-work` (used by the Samanva Forge app inside Jira Cloud). |
 | **Jira Project Permissions** | The signed-in user must have **Browse Projects**, **Create Issues**, **Edit Issues**, **Assign Issues**, **Add Comments**, and **Link Issues** in the selected Jira project. |
