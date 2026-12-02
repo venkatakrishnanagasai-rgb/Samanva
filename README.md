@@ -1,6 +1,3 @@
-Samanva AI Task Assistant - User Documentation
-
-Samanva AI Task Assistant - User Documentation
 
 # Samanva AI Task Assistant - User Documentation
 
